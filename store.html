@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Store — HARU WORKS</title>
+  <meta name="description" content="Samsung Galaxy Store에서 HARU WORKS의 프리미엄 워치페이스를 다운로드하세요." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Background Glow Effects -->
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-glow bg-glow--3"></div>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">H</div>
+        <div class="nav-logo-text">HARU <span>WORKS</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="store.html" class="active">Store</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+      <div class="nav-hamburger" id="navHamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page Header ===== -->
+  <header class="page-header">
+    <div class="container">
+      <div class="section-label reveal">Galaxy Store</div>
+      <h1 class="page-header-title reveal">지금 바로 <span class="gradient-text">다운로드</span></h1>
+      <p class="section-desc reveal">Samsung Galaxy Store에서 HARU WORKS의 워치페이스를 만나보세요.</p>
+    </div>
+  </header>
+
+  <!-- ===== Store Section ===== -->
+  <section style="position:relative;z-index:2;padding-bottom:var(--section-pad)">
+    <div class="container">
+
+      <div class="store-grid">
+
+        <!-- 1. Pearl Butterfly -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/pearl_butterfly.jpg" alt="Pearl Butterfly" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Pearl Butterfly</div>
+            <div class="store-card-cat">Analog · Luxury</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 2. HARU Bunny Night -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/haru_bunny_dark.png" alt="HARU Bunny Night" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">HARU Bunny Night</div>
+            <div class="store-card-cat">Digital · Cute</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 3. Carbon Racer -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/carbon_racer.jpg" alt="Carbon Racer" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Carbon Racer</div>
+            <div class="store-card-cat">Hybrid · Sport</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 4. Stay in Tune -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/flower_collection.jpg" alt="Stay in Tune" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Stay in Tune</div>
+            <div class="store-card-cat">Digital · Floral</div>
+            <div class="store-card-price">₩1,000</div>
+            <a href="#" class="store-card-btn">다운로드</a>
+          </div>
+        </div>
+
+        <!-- 5. Grand Complication -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/luxury_skeleton.jpg" alt="Grand Complication" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Grand Complication</div>
+            <div class="store-card-cat">Analog · Luxury</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 6. Zen Garden -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/zen_garden.jpg" alt="Zen Garden" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Zen Garden</div>
+            <div class="store-card-cat">Digital · Nature</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 7. Crystal Sport -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/crystal_sport.jpg" alt="Crystal Sport" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Crystal Sport</div>
+            <div class="store-card-cat">Digital · Sport</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 8. Cherry Blossom -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/cherry_blossom.jpg" alt="Cherry Blossom" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Cherry Blossom</div>
+            <div class="store-card-cat">Digital · Floral</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 9. Cosmos Info -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/cosmos_info.png" alt="Cosmos Info" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Cosmos Info</div>
+            <div class="store-card-cat">Digital · Info</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+        <!-- 10. Moonphase Roman -->
+        <div class="store-card reveal">
+          <div class="store-card-img"><img src="images/classic_roman.png" alt="Moonphase Roman" /></div>
+          <div class="store-card-body">
+            <div class="store-card-name">Moonphase Roman</div>
+            <div class="store-card-cat">Analog · Classic</div>
+            <div class="store-card-price">Coming Soon</div>
+            <a href="#" class="store-card-btn">Coming Soon</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Store Banner -->
+      <div class="store-banner reveal">
+        <h2 class="store-banner-title">Galaxy Store에서 만나세요</h2>
+        <p class="store-banner-desc">HARU WORKS의 모든 워치페이스는 Samsung Galaxy Store에서 다운로드할 수 있습니다.</p>
+        <a href="#" class="btn-primary">
+          <span>Galaxy Store 바로가기</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">H</div>
+            <div class="nav-logo-text">HARU <span>WORKS</span></div>
+          </a>
+          <p class="footer-brand-desc"> 매일의 시간을 예술로 만드는 프리미엄 워치페이스&nbsp;</p>
+          <p class="footer-brand-desc">디자인 스튜디오. </p>
+<div class="footer-company-info">
+            <span>상호: 하루웍스(HARUWORKS)</span>
+            <span>이메일: <a href="mailto:haruworks@haruworks.co.kr">haruworks@haruworks.co.kr</a></span>
+          </div>
+          <div class="footer-social" style="margin-top: 20px;">
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-column">
+            <h4>Collection</h4>
+            <ul>
+              <li><a href="index.html#gallery">Cute</a></li>
+              <li><a href="index.html#gallery">Luxury</a></li>
+              <li><a href="index.html#gallery">Nature</a></li>
+              <li><a href="index.html#gallery">Sport</a></li>
+              <li><a href="index.html#gallery">Classic</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+              <li><a href="store.html">Galaxy Store</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  <!-- Interactive Details Modal -->
+  <div class="custom-modal" id="detailsModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      
+      <!-- Left: Watch Visual Showcase -->
+      <div class="modal-visual-panel">
+        <div class="watch-mockup-wrapper">
+          <!-- Strap Top -->
+          <div class="watch-strap watch-strap--top strap-sport" id="modalStrapTop"></div>
+          <!-- Watch Chassis -->
+          <div class="watch-body case-black" id="modalWatchBody">
+            <div class="watch-bezel"></div>
+            <!-- Watch Screen -->
+            <div class="watch-screen" id="modalWatchScreen">
+              <img src="" alt="Watch Face" class="watch-face-img" id="modalFaceImg">
+              <div class="watch-hands" id="modalHands">
+                <div class="hand hand--hour" id="modalHourHand"></div>
+                <div class="hand hand--minute" id="modalMinuteHand"></div>
+                <div class="hand hand--second" id="modalSecondHand"></div>
+                <div class="hand-cap"></div>
+              </div>
+              <div class="watch-glass-shine"></div>
+            </div>
+          </div>
+          <!-- Strap Bottom -->
+          <div class="watch-strap watch-strap--bottom strap-sport" id="modalStrapBottom"></div>
+        </div>
+      </div>
+      
+      <!-- Right: Detailed Info & Control -->
+      <div class="modal-info-panel">
+        <span class="modal-tag" id="modalTag">Digital · Floral</span>
+        <h2 class="modal-title" id="modalTitle">Stay in Tune</h2>
+        <p class="modal-desc" id="modalDesc">시간의 흐름에 따라 피어나는 부드러운 꽃잎 디자인. 매시간 새로운 분위기를 선사합니다.</p>
+        
+        <!-- Quick customization in Modal -->
+        <div class="modal-customizer-quick">
+          <div class="switch-container" style="background: none; border: none; padding: 0;">
+            <span class="switch-label">Always-on-Display 보기</span>
+            <label class="switch-toggle">
+              <input type="checkbox" id="modalAodToggle">
+              <span class="switch-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="modal-meta-list">
+          <div class="modal-meta-row">
+            <span class="modal-meta-label">카테고리</span>
+            <span class="modal-meta-val" id="modalMetaCat">Digital</span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="meta-label" style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">평점</span>
+            <span class="modal-meta-val" id="modalMetaRating">⭐ 4.9 (120+ reviews)</span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="modal-meta-label">가격</span>
+            <span class="modal-meta-val" id="modalMetaPrice">₩1,000</span>
+          </div>
+        </div>
+        
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary" id="modalDownloadLink" style="justify-content: center;">
+            스토어에서 받기
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

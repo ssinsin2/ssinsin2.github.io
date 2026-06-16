@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — HARU WORKS</title>
+  <meta name="description" content="HARU WORKS의 프리미엄 워치페이스 갤러리. 미니멀부터 럭셔리까지 다양한 스타일의 워치페이스 컬렉션을 만나보세요." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Background Glow Effects -->
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+  <div class="bg-glow bg-glow--3"></div>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">H</div>
+        <div class="nav-logo-text">HARU <span>WORKS</span></div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Get in Touch</a></li>
+      </ul>
+      <div class="nav-hamburger" id="navHamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Page Header ===== -->
+  <section class="page-header">
+    <div class="container">
+      <div class="section-label">Collection</div>
+      <h1 class="page-header-title">감각을 깨우는 <span class="gradient-text">워치페이스</span></h1>
+      <p class="section-desc">미니멀부터 럭셔리까지, HARU WORKS의 다양한 워치페이스 컬렉션을 만나보세요.</p>
+    </div>
+  </section>
+
+  <!-- ===== Gallery Section ===== -->
+  <section class="gallery" style="position:relative;z-index:2;padding-bottom:var(--section-pad);">
+    <div class="container">
+
+      <!-- Category Filter -->
+      <div class="gallery-filters" id="galleryFilters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cute">Cute</button>
+        <button class="filter-btn" data-filter="luxury">Luxury</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="sport">Sport</button>
+        <button class="filter-btn" data-filter="classic">Classic</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+
+        <!-- 1. Stay in Tune -->
+        <div class="gallery-card reveal" data-category="nature" id="galleryCard1">
+          <div class="gallery-card-image">
+            <img src="images/flower_collection.jpg" alt="Stay in Tune 워치페이스" />
+            <span class="gallery-card-tag">Best</span>
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Stay in Tune</div>
+            <div class="gallery-card-category">Digital · Floral</div>
+          </div>
+        </div>
+
+        <!-- 2. Pearl Butterfly -->
+        <div class="gallery-card reveal" data-category="luxury" id="galleryCard2">
+          <div class="gallery-card-image">
+            <img src="images/pearl_butterfly.jpg" alt="Pearl Butterfly 워치페이스" />
+            <span class="gallery-card-tag">New</span>
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Pearl Butterfly</div>
+            <div class="gallery-card-category">Analog · Luxury</div>
+          </div>
+        </div>
+
+        <!-- 3. HARU Bunny Night -->
+        <div class="gallery-card reveal" data-category="cute" id="galleryCard3">
+          <div class="gallery-card-image">
+            <img src="images/haru_bunny_dark.png" alt="HARU Bunny Night 워치페이스" />
+            <span class="gallery-card-tag">인기</span>
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">HARU Bunny Night</div>
+            <div class="gallery-card-category">Digital · Cute</div>
+          </div>
+        </div>
+
+        <!-- 4. HARU Bunny Day -->
+        <div class="gallery-card reveal" data-category="cute" id="galleryCard4">
+          <div class="gallery-card-image">
+            <img src="images/haru_bunny_light.png" alt="HARU Bunny Day 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">HARU Bunny Day</div>
+            <div class="gallery-card-category">Digital · Cute</div>
+          </div>
+        </div>
+
+        <!-- 5. Grand Complication -->
+        <div class="gallery-card reveal" data-category="luxury" id="galleryCard5">
+          <div class="gallery-card-image">
+            <img src="images/luxury_skeleton.jpg" alt="Grand Complication 워치페이스" />
+            <span class="gallery-card-tag">Hot</span>
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Grand Complication</div>
+            <div class="gallery-card-category">Analog · Luxury</div>
+          </div>
+        </div>
+
+        <!-- 6. Divine Light -->
+        <div class="gallery-card reveal" data-category="classic" id="galleryCard6">
+          <div class="gallery-card-image">
+            <img src="images/divine_light.jpg" alt="Divine Light 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Divine Light</div>
+            <div class="gallery-card-category">Analog · Art</div>
+          </div>
+        </div>
+
+        <!-- 7. Zen Garden -->
+        <div class="gallery-card reveal" data-category="nature" id="galleryCard7">
+          <div class="gallery-card-image">
+            <img src="images/zen_garden.jpg" alt="Zen Garden 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Zen Garden</div>
+            <div class="gallery-card-category">Digital · Nature</div>
+          </div>
+        </div>
+
+        <!-- 8. Cherry Blossom -->
+        <div class="gallery-card reveal" data-category="nature" id="galleryCard8">
+          <div class="gallery-card-image">
+            <img src="images/cherry_blossom.jpg" alt="Cherry Blossom 워치페이스" />
+            <span class="gallery-card-tag">New</span>
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Cherry Blossom</div>
+            <div class="gallery-card-category">Digital · Floral</div>
+          </div>
+        </div>
+
+        <!-- 9. Moonphase Roman -->
+        <div class="gallery-card reveal" data-category="classic" id="galleryCard9">
+          <div class="gallery-card-image">
+            <img src="images/classic_roman.png" alt="Moonphase Roman 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Moonphase Roman</div>
+            <div class="gallery-card-category">Analog · Classic</div>
+          </div>
+        </div>
+
+        <!-- 10. Pixel Adventure -->
+        <div class="gallery-card reveal" data-category="cute" id="galleryCard10">
+          <div class="gallery-card-image">
+            <img src="images/pixel_adventure.png" alt="Pixel Adventure 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Pixel Adventure</div>
+            <div class="gallery-card-category">Digital · Retro</div>
+          </div>
+        </div>
+
+        <!-- 11. Gold Chrono -->
+        <div class="gallery-card reveal" data-category="sport" id="galleryCard11">
+          <div class="gallery-card-image">
+            <img src="images/gold_chrono.png" alt="Gold Chrono 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Gold Chrono</div>
+            <div class="gallery-card-category">Analog · Sport</div>
+          </div>
+        </div>
+
+        <!-- 12. Crystal Sport -->
+        <div class="gallery-card reveal" data-category="sport" id="galleryCard12">
+          <div class="gallery-card-image">
+            <img src="images/crystal_sport.jpg" alt="Crystal Sport 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Crystal Sport</div>
+            <div class="gallery-card-category">Digital · Sport</div>
+          </div>
+        </div>
+
+        <!-- 13. Cosmos Info -->
+        <div class="gallery-card reveal" data-category="sport" id="galleryCard13">
+          <div class="gallery-card-image">
+            <img src="images/cosmos_info.png" alt="Cosmos Info 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Cosmos Info</div>
+            <div class="gallery-card-category">Digital · Info</div>
+          </div>
+        </div>
+
+        <!-- 14. Film Reel -->
+        <div class="gallery-card reveal" data-category="classic" id="galleryCard14">
+          <div class="gallery-card-image">
+            <img src="images/film_reel.png" alt="Film Reel 워치페이스" />
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Film Reel</div>
+            <div class="gallery-card-category">Digital · Minimal</div>
+          </div>
+        </div>
+
+        <!-- 15. Carbon Racer -->
+        <div class="gallery-card reveal" data-category="sport" id="galleryCard15">
+          <div class="gallery-card-image">
+            <img src="images/carbon_racer.jpg" alt="Carbon Racer 워치페이스" />
+            <span class="gallery-card-tag">Hot</span>
+            <div class="gallery-card-overlay"></div>
+          </div>
+          <div class="gallery-card-info">
+            <div class="gallery-card-name">Carbon Racer</div>
+            <div class="gallery-card-category">Hybrid · Sport</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="nav-logo-icon">H</div>
+            <div class="nav-logo-text">HARU <span>WORKS</span></div>
+          </a>
+          <p class="footer-brand-desc"> 매일의 시간을 예술로 만드는 프리미엄 워치페이스&nbsp;</p>
+          <p class="footer-brand-desc">디자인 스튜디오. </p>
+<div class="footer-company-info">
+            <span>상호: 하루웍스(HARUWORKS)</span> <span>&nbsp;</span><br>
+            <span>이메일: <a href="mailto:haruworks@haruworks.co.kr">haruworks@haruworks.co.kr</a></span>
+          </div>
+          <div class="footer-social" style="margin-top: 20px;">
+            <a href="#" id="socialInstagram" aria-label="Instagram">📸</a>
+            <a href="#" id="socialTwitter" aria-label="Twitter">🐦</a>
+            <a href="#" id="socialYoutube" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-column">
+            <h4>Collection</h4>
+            <ul>
+              <li><a href="gallery.html">Cute</a></li>
+              <li><a href="gallery.html">Luxury</a></li>
+              <li><a href="gallery.html">Nature</a></li>
+              <li><a href="gallery.html">Sport</a></li>
+              <li><a href="gallery.html">Classic</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="#">Galaxy Store</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+  <!-- Interactive Details Modal -->
+  <div class="custom-modal" id="detailsModal">
+    <div class="modal-card">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      
+      <!-- Left: Watch Visual Showcase -->
+      <div class="modal-visual-panel">
+        <div class="watch-mockup-wrapper">
+          <!-- Strap Top -->
+          <div class="watch-strap watch-strap--top strap-sport" id="modalStrapTop"></div>
+          <!-- Watch Chassis -->
+          <div class="watch-body case-black" id="modalWatchBody">
+            <div class="watch-bezel"></div>
+            <!-- Watch Screen -->
+            <div class="watch-screen" id="modalWatchScreen">
+              <img src="" alt="Watch Face" class="watch-face-img" id="modalFaceImg">
+              <div class="watch-hands" id="modalHands">
+                <div class="hand hand--hour" id="modalHourHand"></div>
+                <div class="hand hand--minute" id="modalMinuteHand"></div>
+                <div class="hand hand--second" id="modalSecondHand"></div>
+                <div class="hand-cap"></div>
+              </div>
+              <div class="watch-glass-shine"></div>
+            </div>
+          </div>
+          <!-- Strap Bottom -->
+          <div class="watch-strap watch-strap--bottom strap-sport" id="modalStrapBottom"></div>
+        </div>
+      </div>
+      
+      <!-- Right: Detailed Info & Control -->
+      <div class="modal-info-panel">
+        <span class="modal-tag" id="modalTag">Digital · Floral</span>
+        <h2 class="modal-title" id="modalTitle">Stay in Tune</h2>
+        <p class="modal-desc" id="modalDesc">시간의 흐름에 따라 피어나는 부드러운 꽃잎 디자인. 매시간 새로운 분위기를 선사합니다.</p>
+        
+        <!-- Quick customization in Modal -->
+        <div class="modal-customizer-quick">
+          <div class="switch-container" style="background: none; border: none; padding: 0;">
+            <span class="switch-label">Always-on-Display 보기</span>
+            <label class="switch-toggle">
+              <input type="checkbox" id="modalAodToggle">
+              <span class="switch-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="modal-meta-list">
+          <div class="modal-meta-row">
+            <span class="modal-meta-label">카테고리</span>
+            <span class="modal-meta-val" id="modalMetaCat">Digital</span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="meta-label" style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">평점</span>
+            <span class="modal-meta-val" id="modalMetaRating">⭐ 4.9 (120+ reviews)</span>
+          </div>
+          <div class="modal-meta-row">
+            <span class="modal-meta-label">가격</span>
+            <span class="modal-meta-val" id="modalMetaPrice">₩1,000</span>
+          </div>
+        </div>
+        
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary" id="modalDownloadLink" style="justify-content: center;">
+            스토어에서 받기
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
